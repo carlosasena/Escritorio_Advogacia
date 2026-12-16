@@ -3,55 +3,107 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Quem Somos | Martins Advogadas</title>
+    <meta name="description" content="Conheça a Martins Advogadas, sua forma de atuação, missão e valores.">
+    <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="style/style.css">
+    <script src="js/script.js" defer></script>
 </head>
 <body>
+    <a class="pular" href="#conteudo">Pular para o conteúdo</a>
 
-    <nav>
-        <ul>
-            <li><a href="index.html">Home</a></li>
-            <li><a href="quem_somos.html">Quem Somos</a></li>
-            <li><a href="area_atuacao.html">Áreas de Atuações</a></li>
-            <li><a href="direito_internacional.html">Direito Internacional</a></li>
-            <li><a href="contato.html">Contato</a></li>
-        </ul>
-    </nav>
+    <header class="topo">
+        <div class="container topo__conteudo">
+            <a class="marca" href="index.html">Martins Advogadas</a>
+            <button class="menu-botao" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+            <nav id="menu" aria-label="Principal">
+                <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="quem_somos.html" aria-current="page">Quem Somos</a></li>
+                <li><a href="area_atuacao.html">Áreas de Atuação</a></li>
+                <li><a href="direito_internacional.html">Direito Internacional</a></li>
+                <li><a href="contato.html">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
 
-    <main>
-        <h1>Quem Somos</h1>
-        
-        <h2>Identidade do escritório</h2>
-        
-        <p>
-            A <strong>Martins Advogadas</strong> é um escritório de advocacia contemporâneo que une visão estratégica, rigor técnico e atendimento próximo. Conduzido por advogadas com sólida formação jurídica e experiência na atuação judicial e extrajudicial, o escritório atua com foco na proteção efetiva dos direitos e interesses de seus clientes.
-        </p>
-        
-        <h2>Forma de atuação</h2>
-        
-        <p>
-            Cada demanda é analisada de forma criteriosa, com estudo aprofundado da legislação, da doutrina e da jurisprudência aplicáveis. Buscamos unir firmeza técnica e sensibilidade para oferecer orientação clara, segura e transparente em todas as fases — do diagnóstico inicial à condução do procedimento.
-        </p>
-        
-        <h2>Missão e valores</h2>
-        <ul>
-            
-            <li>
-                <strong>Missão</strong>: oferecer orientação jurídica responsável, clara e estratégica, construindo relações de confiança duradouras por meio da defesa firme de direitos.
-            </li>
-            <li>
-                <strong>Valores</strong>: ética profissional, responsabilidade técnica, transparência, discrição e atendimento personalizado.
-            </li>
-        </ul>
+    <main id="conteudo">
+        <section class="abertura ">
+            <div class="container">
+                <h1>Quem Somos</h1>
+                <p class="abertura__texto">Um escritório de advocacia contemporâneo que une visão estratégica, rigor técnico e atendimento próximo.</p>
+            </div>
+        </section>
 
-        <p>Orientação jurídica segura e transparente para decisões que exigem confiança.</p>
+        <section class="bloco ">
+            <div class="container bloco__grade">
+                <h2>O escritório</h2>
+                <div class="bloco__corpo">
+                    <p>A <strong>Martins Advogadas</strong> é conduzida por advogadas com sólida formação jurídica e experiência na atuação judicial e extrajudicial, com foco na proteção efetiva dos direitos e interesses de seus clientes.</p>
+                </div>
+            </div>
+        </section>
 
-        <p>* **CTA:** Fale com o escritório</p>
+        <section class="bloco bloco--claro">
+            <div class="container bloco__grade">
+                <h2>Forma de atuação</h2>
+                <div class="bloco__corpo">
+                    <p>Cada demanda é analisada de forma criteriosa, com estudo aprofundado da legislação, da doutrina e da jurisprudência aplicáveis. Buscamos unir firmeza técnica e sensibilidade para oferecer orientação clara, segura e transparente em todas as fases, do diagnóstico inicial à condução do procedimento.</p>
+                </div>
+            </div>
+        </section>
 
+        <section class="bloco ">
+            <div class="container bloco__grade">
+                <h2>Missão e valores</h2>
+                <div class="bloco__corpo">
+                    <h3>Missão</h3>
+                    <p>Oferecer orientação jurídica responsável, clara e estratégica, construindo relações de confiança duradouras por meio da defesa firme de direitos.</p>
+                    <h3>Valores</h3>
+                    <ul class="valores">
+                        <li>Ética profissional</li>
+                        <li>Responsabilidade técnica</li>
+                        <li>Transparência</li>
+                        <li>Discrição</li>
+                        <li>Atendimento personalizado</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="chamada">
+            <div class="container chamada__conteudo">
+                <p>Orientação jurídica segura e transparente para decisões que exigem confiança.</p>
+                <a class="botao" href="contato.html">Fale com o escritório</a>
+            </div>
+        </section>
     </main>
 
-    <footer>
-
+    <footer class="rodape">
+        <div class="container rodape__grade">
+            <div>
+                <p class="marca">Martins Advogadas</p>
+                <p>Atuação preventiva e contenciosa, com ética, discrição e clareza.</p>
+            </div>
+            <nav aria-label="Rodapé">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="quem_somos.html">Quem Somos</a></li>
+                    <li><a href="area_atuacao.html">Áreas de Atuação</a></li>
+                    <li><a href="direito_internacional.html">Direito Internacional</a></li>
+                    <li><a href="contato.html">Contato</a></li>
+                </ul>
+            </nav>
+            <!-- PREENCHER: dados reais do escritório -->
+            <address>
+                <p>[Telefone / WhatsApp]</p>
+                <p>[E-mail institucional]</p>
+                <p>[Endereço e horário de atendimento]</p>
+                <p>[Advogadas responsáveis e números da OAB]</p>
+            </address>
+        </div>
+        <p class="container rodape__legal">© <span data-ano>2026</span> Martins Advogadas. Conteúdo de caráter informativo.</p>
     </footer>
-
 </body>
 </html>

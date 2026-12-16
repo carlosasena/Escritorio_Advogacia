@@ -3,68 +3,129 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Áreas de Atuação | Martins Advogadas</title>
+    <meta name="description" content="Direito internacional e imigratório, família, trabalho, previdenciário, civil e patrimonial.">
+    <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="style/style.css">
+    <script src="js/script.js" defer></script>
 </head>
 <body>
+    <a class="pular" href="#conteudo">Pular para o conteúdo</a>
 
-    <nav>
-        <ul>
-            <li><a href="index.html">Home</a></li>
-            <li><a href="quem_somos.html">Quem Somos</a></li>
-            <li><a href="area_atuacao.html">Áreas de Atuações</a></li>
-            <li><a href="direito_internacional.html">Direito Internacional</a></li>
-            <li><a href="contato.html">Contato</a></li>
-        </ul>
-    </nav>
+    <header class="topo">
+        <div class="container topo__conteudo">
+            <a class="marca" href="index.html">Martins Advogadas</a>
+            <button class="menu-botao" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+            <nav id="menu" aria-label="Principal">
+                <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="quem_somos.html">Quem Somos</a></li>
+                <li><a href="area_atuacao.html" aria-current="page">Áreas de Atuação</a></li>
+                <li><a href="direito_internacional.html">Direito Internacional</a></li>
+                <li><a href="contato.html">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
 
-    <main>
-        <h1>Áreas de Atuação</h1>
-        
-        <h2>Visão geral</h2>
-        
-        <p>
-            Atuamos de forma preventiva e contenciosa, elaborando estratégias jurídicas alinhadas às particularidades de cada caso e aos objetivos de nossos clientes.
-        </p>
-        
-        <h2>Direito Internacional e Imigratório</h2>
-        
-        <p>
-            Assessoria jurídica em situações que envolvem múltiplas jurisdições, tratados internacionais e normas migratórias, incluindo regularização migratória, obtenção de vistos, reconhecimento de cidadania estrangeira, validação de documentos, casamento e divórcio internacional, alimentos no exterior, guarda internacional e reconhecimento de decisões estrangeiras.
-        </p>
-        
-        <h2>Direito de Família</h2>
-        
-        <p>
-            Atuação técnica e sensível em divórcio, guarda de filhos, pensão alimentícia, regulamentação de convivência e demais demandas familiares, buscando soluções equilibradas, discretas e juridicamente seguras.
-        </p>
-        
-        <h2>Direito do Trabalho</h2>
-        
-        <p>
-            Assessoria e representação em conflitos decorrentes das relações de trabalho, abrangendo verbas rescisórias, horas extras, reconhecimento de vínculo empregatício e demais medidas voltadas à correta aplicação da legislação trabalhista.
-        </p>
-        
-        <h2>Direito Previdenciário</h2>
-        
-        <p>
-            Orientação e acompanhamento em requerimentos e demandas previdenciárias, incluindo aposentadorias, benefícios por incapacidade, pensões e revisões, com análise criteriosa do histórico contributivo perante os órgãos competentes e em juízo.
-        </p>
-        
-        <h2>Direito Civil e Patrimonial</h2>
-        
-        <p>
-            Atuação na prevenção e solução de conflitos civis e patrimoniais, como responsabilidade civil, indenizações, obrigações contratuais, cobranças e medidas de tutela de bens e direitos.
-        </p>
+    <main id="conteudo">
+        <section class="abertura ">
+            <div class="container">
+                <h1>Áreas de Atuação</h1>
+                <p class="abertura__texto">Atuamos de forma preventiva e contenciosa, elaborando estratégias jurídicas alinhadas às particularidades de cada caso e aos objetivos de nossos clientes.</p>
+                <ul class="atalhos">
+                    <li><a href="#internacional">Direito Internacional e Imigratório</a></li>
+                    <li><a href="#familia">Direito de Família</a></li>
+                    <li><a href="#trabalho">Direito do Trabalho</a></li>
+                    <li><a href="#previdenciario">Direito Previdenciário</a></li>
+                    <li><a href="#civil">Direito Civil e Patrimonial</a></li>
+                </ul>
+            </div>
+        </section>
 
-        <p>Orientação jurídica segura e transparente para decisões que exigem confiança.</p>
+        <section class="bloco " id="internacional">
+            <div class="container bloco__grade">
+                <h2>Direito Internacional e Imigratório</h2>
+                <div class="bloco__corpo">
+                    <p>Assessoria jurídica em situações que envolvem múltiplas jurisdições, tratados internacionais e normas migratórias, incluindo regularização migratória, obtenção de vistos, reconhecimento de cidadania estrangeira, validação de documentos, casamento e divórcio internacional, alimentos no exterior, guarda internacional e reconhecimento de decisões estrangeiras.</p>
+                    <p><a href="contato.html?area=internacional">Falar sobre Direito Internacional e Imigratório</a></p>
+                    <p><a href="direito_internacional.html">Ver serviços e etapas do atendimento internacional</a></p>
+                </div>
+            </div>
+        </section>
 
-        <p>* **CTA:** Fale com o escritório</p>
+        <section class="bloco bloco--claro" id="familia">
+            <div class="container bloco__grade">
+                <h2>Direito de Família</h2>
+                <div class="bloco__corpo">
+                    <p>Atuação técnica e sensível em divórcio, guarda de filhos, pensão alimentícia, regulamentação de convivência e demais demandas familiares, buscando soluções equilibradas, discretas e juridicamente seguras.</p>
+                    <p><a href="contato.html?area=familia">Falar sobre Direito de Família</a></p>
+                </div>
+            </div>
+        </section>
 
+        <section class="bloco " id="trabalho">
+            <div class="container bloco__grade">
+                <h2>Direito do Trabalho</h2>
+                <div class="bloco__corpo">
+                    <p>Assessoria e representação em conflitos decorrentes das relações de trabalho, abrangendo verbas rescisórias, horas extras, reconhecimento de vínculo empregatício e demais medidas voltadas à correta aplicação da legislação trabalhista.</p>
+                    <p><a href="contato.html?area=trabalho">Falar sobre Direito do Trabalho</a></p>
+                </div>
+            </div>
+        </section>
+
+        <section class="bloco bloco--claro" id="previdenciario">
+            <div class="container bloco__grade">
+                <h2>Direito Previdenciário</h2>
+                <div class="bloco__corpo">
+                    <p>Orientação e acompanhamento em requerimentos e demandas previdenciárias, incluindo aposentadorias, benefícios por incapacidade, pensões e revisões, com análise criteriosa do histórico contributivo perante os órgãos competentes e em juízo.</p>
+                    <p><a href="contato.html?area=previdenciario">Falar sobre Direito Previdenciário</a></p>
+                </div>
+            </div>
+        </section>
+
+        <section class="bloco " id="civil">
+            <div class="container bloco__grade">
+                <h2>Direito Civil e Patrimonial</h2>
+                <div class="bloco__corpo">
+                    <p>Atuação na prevenção e solução de conflitos civis e patrimoniais, como responsabilidade civil, indenizações, obrigações contratuais, cobranças e medidas de tutela de bens e direitos.</p>
+                    <p><a href="contato.html?area=civil">Falar sobre Direito Civil e Patrimonial</a></p>
+                </div>
+            </div>
+        </section>
+
+        <section class="chamada">
+            <div class="container chamada__conteudo">
+                <p>Orientação jurídica segura e transparente para decisões que exigem confiança.</p>
+                <a class="botao" href="contato.html">Fale com o escritório</a>
+            </div>
+        </section>
     </main>
 
-    <footer>
-
+    <footer class="rodape">
+        <div class="container rodape__grade">
+            <div>
+                <p class="marca">Martins Advogadas</p>
+                <p>Atuação preventiva e contenciosa, com ética, discrição e clareza.</p>
+            </div>
+            <nav aria-label="Rodapé">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="quem_somos.html">Quem Somos</a></li>
+                    <li><a href="area_atuacao.html">Áreas de Atuação</a></li>
+                    <li><a href="direito_internacional.html">Direito Internacional</a></li>
+                    <li><a href="contato.html">Contato</a></li>
+                </ul>
+            </nav>
+            <!-- PREENCHER: dados reais do escritório -->
+            <address>
+                <p>[Telefone / WhatsApp]</p>
+                <p>[E-mail institucional]</p>
+                <p>[Endereço e horário de atendimento]</p>
+                <p>[Advogadas responsáveis e números da OAB]</p>
+            </address>
+        </div>
+        <p class="container rodape__legal">© <span data-ano>2026</span> Martins Advogadas. Conteúdo de caráter informativo.</p>
     </footer>
-
 </body>
 </html>

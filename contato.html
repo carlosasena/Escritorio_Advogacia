@@ -3,46 +3,131 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Contato | Martins Advogadas</title>
+    <meta name="description" content="Entre em contato com a Martins Advogadas. Atendimento com sigilo, clareza e atenção individualizada.">
+    <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="style/style.css">
+    <script src="js/script.js" defer></script>
 </head>
 <body>
+    <a class="pular" href="#conteudo">Pular para o conteúdo</a>
 
-    <nav>
-        <ul>
-            <li><a href="index.html">Home</a></li>
-            <li><a href="quem_somos.html">Quem Somos</a></li>
-            <li><a href="area_atuacao.html">Áreas de Atuações</a></li>
-            <li><a href="direito_internacional.html">Direito Internacional</a></li>
-            <li><a href="contato.html">Conto</a></li>
-        </ul>
-    </nav>
+    <header class="topo">
+        <div class="container topo__conteudo">
+            <a class="marca" href="index.html">Martins Advogadas</a>
+            <button class="menu-botao" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+            <nav id="menu" aria-label="Principal">
+                <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="quem_somos.html">Quem Somos</a></li>
+                <li><a href="area_atuacao.html">Áreas de Atuação</a></li>
+                <li><a href="direito_internacional.html">Direito Internacional</a></li>
+                <li><a href="contato.html" aria-current="page">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
 
-    <main>
-        <h1>Contato</h1>
-        
-        <h2>Convite ao atendimento</h2>
-        
-        <p>
-            Se você precisa de orientação jurídica ou deseja avaliar uma demanda, entre em contato com a <strong>Martins Advogadas</strong>.
-        </p>
+    <main id="conteudo">
+        <section class="abertura ">
+            <div class="container">
+                <h1>Contato</h1>
+                <p class="abertura__texto">Se você precisa de orientação jurídica ou deseja avaliar uma demanda, entre em contato com a Martins Advogadas. Atendemos com sigilo, clareza e atenção individualizada.</p>
+            </div>
+        </section>
 
-        <p>
-            Atendemos com sigilo, clareza e atenção individualizada.
-        </p>
+        <section class="bloco ">
+            <div class="container bloco__grade">
+                <h2>Envie sua mensagem</h2>
+                <div class="bloco__corpo">
+                    <form id="formulario" class="formulario">
+                        <label for="nome">Nome</label>
+                        <input id="nome" name="nome" type="text" autocomplete="name" required>
 
-        <form action="*">
-                   
-          <p>* Formulário de contato (nome, e-mail, telefone/WhatsApp, área de interesse e breve relato da demanda).</p>
-          <p>* Canais diretos de atendimento (telefone, e-mail institucional, endereço/modalidade de atendimento presencial ou online).</p>
-          <p>* Aviso de confidencialidade e sigilo profissional.</p>
+                        <label for="email">E-mail</label>
+                        <input id="email" name="email" type="email" autocomplete="email" required>
 
-        </form>
+                        <label for="telefone">Telefone / WhatsApp</label>
+                        <input id="telefone" name="telefone" type="tel" autocomplete="tel" required>
 
+                        <label for="area">Área de interesse</label>
+                        <select id="area" name="area" required>
+                                <option value="">Selecione uma área</option>
+                                <option value="internacional">Direito Internacional e Imigratório</option>
+                                <option value="familia">Direito de Família</option>
+                                <option value="trabalho">Direito do Trabalho</option>
+                                <option value="previdenciario">Direito Previdenciário</option>
+                                <option value="civil">Direito Civil e Patrimonial</option>
+                                <option value="outro">Outro assunto</option>
+                        </select>
+
+                        <label for="relato">Breve relato da demanda</label>
+                        <textarea id="relato" name="relato" rows="5" maxlength="1000" required></textarea>
+
+                        <label class="aceite">
+                            <input type="checkbox" name="aceite" required>
+                            <span>Autorizo o uso destes dados para retorno do meu contato.</span>
+                        </label>
+
+                        <div class="acoes">
+                            <button class="botao" type="submit" value="whatsapp">Enviar pelo WhatsApp</button>
+                            <button class="botao botao--contorno" type="submit" value="email">Enviar por e-mail</button>
+                        </div>
+                        <p class="formulario__aviso" role="status"></p>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <section class="bloco bloco--claro">
+            <div class="container bloco__grade">
+                <h2>Canais de atendimento</h2>
+                <div class="bloco__corpo">
+                    <!-- PREENCHER: dados reais do escritório -->
+                    <h3>Telefone e WhatsApp</h3>
+                    <p>[Telefone / WhatsApp]</p>
+                    <h3>E-mail</h3>
+                    <p>[E-mail institucional]</p>
+                    <h3>Atendimento presencial ou online</h3>
+                    <p>[Endereço, modalidades e horário]</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="bloco ">
+            <div class="container bloco__grade">
+                <h2>Confidencialidade</h2>
+                <div class="bloco__corpo">
+                    <p>As informações enviadas são tratadas com confidencialidade e sigilo profissional, e usadas apenas para responder ao seu contato. Evite enviar documentos ou dados sensíveis na primeira mensagem. O envio não cria, por si só, uma relação entre cliente e advogada.</p>
+                </div>
+            </div>
+        </section>
     </main>
 
-    <footer>
-
+    <footer class="rodape">
+        <div class="container rodape__grade">
+            <div>
+                <p class="marca">Martins Advogadas</p>
+                <p>Atuação preventiva e contenciosa, com ética, discrição e clareza.</p>
+            </div>
+            <nav aria-label="Rodapé">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="quem_somos.html">Quem Somos</a></li>
+                    <li><a href="area_atuacao.html">Áreas de Atuação</a></li>
+                    <li><a href="direito_internacional.html">Direito Internacional</a></li>
+                    <li><a href="contato.html">Contato</a></li>
+                </ul>
+            </nav>
+            <!-- PREENCHER: dados reais do escritório -->
+            <address>
+                <p>[Telefone / WhatsApp]</p>
+                <p>[E-mail institucional]</p>
+                <p>[Endereço e horário de atendimento]</p>
+                <p>[Advogadas responsáveis e números da OAB]</p>
+            </address>
+        </div>
+        <p class="container rodape__legal">© <span data-ano>2026</span> Martins Advogadas. Conteúdo de caráter informativo.</p>
     </footer>
-
 </body>
 </html>

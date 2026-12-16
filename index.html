@@ -3,58 +3,102 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Martins Advogadas | Advocacia estratégica e próxima</title>
+    <meta name="description" content="Escritório de advocacia com atuação em direito internacional, família, trabalho, previdenciário, civil e patrimonial.">
+    <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="style/style.css">
+    <script src="js/script.js" defer></script>
 </head>
 <body>
+    <a class="pular" href="#conteudo">Pular para o conteúdo</a>
 
-    <nav>
-        <ul>
-            <li><a href="index.html">Home</a></li>
-            <li><a href="quem_somos.html">Quem Somos</a></li>
-            <li><a href="area_atuacao.html">Áreas de Atuações</a></li>
-            <li><a href="direito_internacional.html">Direito Internacional</a></li>
-            <li><a href="contato.html">Contato</a></li>
-        </ul>
-    </nav>
+    <header class="topo">
+        <div class="container topo__conteudo">
+            <a class="marca" href="index.html">Martins Advogadas</a>
+            <button class="menu-botao" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+            <nav id="menu" aria-label="Principal">
+                <ul>
+                <li><a href="index.html" aria-current="page">Home</a></li>
+                <li><a href="quem_somos.html">Quem Somos</a></li>
+                <li><a href="area_atuacao.html">Áreas de Atuação</a></li>
+                <li><a href="direito_internacional.html">Direito Internacional</a></li>
+                <li><a href="contato.html">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
 
-   <main>
-        <h1>Martins Advogadas</h1>
-        <h2>Atuação jurídica estratégica, rigor técnico e proximidade em cada etapa do processo.</h2>
-        <p>
-            Oferecemos soluções jurídicas personalizadas, fundamentadas na legislação vigente, na doutrina e na jurisprudência, com atuação preventiva e contenciosa. Compreendemos que cada demanda envolve decisões sensíveis e impacta diretamente a vida pessoal, familiar, profissional ou patrimonial de quem nos procura; por isso, conduzimos cada caso com ética, discrição, clareza na comunicação e acompanhamento contínuo.
-        </p>
-        * **Chamada para ação (CTA): Agendar atendimento | Conhecer áreas de atuação
-        <h2>Resumo das frentes de atuação</h2>
-        <p>
-                Estruturamos nosso trabalho com análise criteriosa de cada caso e estratégias sob medida nas seguintes áreas:
-        </p>
-        <ul>       
-            <li>
-                <strong>Direito Internacional</strong> e I<strong>migratório</strong>: demandas transnacionais, vistos, regularização migratória, cidadania e validação de documentos.
-            </li>
-            <li>
-                <strong>Direito de Família</strong>: divórcio, guarda, pensão alimentícia, regulamentação de convivência e soluções consensuais ou contenciosas.
-            </li>
-            <li>
-                <strong>Direito do Trabalho</strong>: defesa de direitos em relações empregatícias, verbas rescisórias, horas extras e reconhecimento de vínculo.
-            </li>
-            <li>
-                <strong>Direito Previdenciário</strong>: análise contributiva, aposentadorias, benefícios por incapacidade, pensões e revisões.
-            </li>
-            <li>
-                <strong>Direito Civil</strong> e <strong>Patrimonial</strong>: responsabilidade civil, indenizações, contratos, cobranças e proteção patrimonial.
-            </li>
-        </ul>
-        
-        <p>Orientação jurídica segura e transparente para decisões que exigem confiança.</p>
+    <main id="conteudo">
+        <section class="abertura abertura--home">
+            <div class="container">
+                <h1>Martins Advogadas</h1>
+                <p class="abertura__lema">Atuação jurídica estratégica, rigor técnico e proximidade em cada etapa do processo.</p>
+                <p class="abertura__texto">Oferecemos soluções jurídicas personalizadas, fundamentadas na legislação vigente, na doutrina e na jurisprudência, com atuação preventiva e contenciosa.</p>
+                <div class="acoes">
+                    <a class="botao" href="contato.html">Agendar atendimento</a>
+                    <a class="botao botao--contorno" href="area_atuacao.html">Conhecer áreas de atuação</a>
+                </div>
+            </div>
+        </section>
 
-        <p>* **CTA:** Fale com o escritório</p>
+        <section class="bloco ">
+            <div class="container bloco__grade">
+                <h2>Cada caso, com atenção</h2>
+                <div class="bloco__corpo">
+                    <p>Compreendemos que cada demanda envolve decisões sensíveis e impacta diretamente a vida pessoal, familiar, profissional ou patrimonial de quem nos procura. Por isso, conduzimos cada caso com ética, discrição, clareza na comunicação e acompanhamento contínuo.</p>
+                    <p><a href="quem_somos.html">Conheça o escritório</a></p>
+                </div>
+            </div>
+        </section>
 
-   </main>
+        <section class="bloco bloco--claro">
+            <div class="container bloco__grade">
+                <h2>Frentes de atuação</h2>
+                <div class="bloco__corpo">
+                    <p>Estruturamos nosso trabalho com análise criteriosa de cada caso e estratégias sob medida nas seguintes áreas:</p>
+                    <ul class="indice">
+                        <li><a href="area_atuacao.html#internacional"><h3>Direito Internacional e Imigratório</h3><p>Demandas transnacionais, vistos, regularização migratória, cidadania e validação de documentos.</p></a></li>
+                        <li><a href="area_atuacao.html#familia"><h3>Direito de Família</h3><p>Divórcio, guarda, pensão alimentícia, regulamentação de convivência e soluções consensuais ou contenciosas.</p></a></li>
+                        <li><a href="area_atuacao.html#trabalho"><h3>Direito do Trabalho</h3><p>Defesa de direitos em relações empregatícias, verbas rescisórias, horas extras e reconhecimento de vínculo.</p></a></li>
+                        <li><a href="area_atuacao.html#previdenciario"><h3>Direito Previdenciário</h3><p>Análise contributiva, aposentadorias, benefícios por incapacidade, pensões e revisões.</p></a></li>
+                        <li><a href="area_atuacao.html#civil"><h3>Direito Civil e Patrimonial</h3><p>Responsabilidade civil, indenizações, contratos, cobranças e proteção patrimonial.</p></a></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
 
-   <footer>
+        <section class="chamada">
+            <div class="container chamada__conteudo">
+                <p>Orientação jurídica segura e transparente para decisões que exigem confiança.</p>
+                <a class="botao" href="contato.html">Fale com o escritório</a>
+            </div>
+        </section>
+    </main>
 
-   </footer>
-
+    <footer class="rodape">
+        <div class="container rodape__grade">
+            <div>
+                <p class="marca">Martins Advogadas</p>
+                <p>Atuação preventiva e contenciosa, com ética, discrição e clareza.</p>
+            </div>
+            <nav aria-label="Rodapé">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="quem_somos.html">Quem Somos</a></li>
+                    <li><a href="area_atuacao.html">Áreas de Atuação</a></li>
+                    <li><a href="direito_internacional.html">Direito Internacional</a></li>
+                    <li><a href="contato.html">Contato</a></li>
+                </ul>
+            </nav>
+            <!-- PREENCHER: dados reais do escritório -->
+            <address>
+                <p>[Telefone / WhatsApp]</p>
+                <p>[E-mail institucional]</p>
+                <p>[Endereço e horário de atendimento]</p>
+                <p>[Advogadas responsáveis e números da OAB]</p>
+            </address>
+        </div>
+        <p class="container rodape__legal">© <span data-ano>2026</span> Martins Advogadas. Conteúdo de caráter informativo.</p>
+    </footer>
 </body>
 </html>
