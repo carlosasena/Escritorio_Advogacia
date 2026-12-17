@@ -5,7 +5,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Contato | Martins Advogadas</title>
     <meta name="description" content="Entre em contato com a Martins Advogadas. Atendimento com sigilo, clareza e atenção individualizada.">
-    <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="favicon.ico" sizes="48x48">
+    <link rel="icon" href="img/favicon-32x32.png" type="image/png" sizes="32x32">
+    <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+    <link rel="manifest" href="site.webmanifest">
+    <meta name="theme-color" content="#0D1B2A">
     <link rel="stylesheet" href="style/style.css">
     <script src="js/script.js" defer></script>
 </head>
@@ -14,7 +18,10 @@
 
     <header class="topo">
         <div class="container topo__conteudo">
-            <a class="marca" href="index.html">Martins Advogadas</a>
+            <a class="logo" href="index.html" aria-label="Martins Advogadas, página inicial">
+                <img src="img/emblema-topo.png" alt="" width="160" height="160">
+                <img src="img/logotipo-nome.webp" alt="" class="logo__nome">
+            </a>
             <button class="menu-botao" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
             <nav id="menu" aria-label="Principal">
                 <ul>
@@ -27,6 +34,8 @@
             </nav>
         </div>
     </header>
+
+    <div class="marca-dagua" aria-hidden="true"></div>
 
     <main id="conteudo">
         <section class="abertura ">
@@ -121,10 +130,11 @@
             </nav>
             <!-- PREENCHER: dados reais do escritório -->
             <address>
-                <p>[Telefone / WhatsApp]</p>
+                <p>Contatos: +55 43 8475-6271 / +55 43 8803-2991</p>
                 <p>[E-mail institucional]</p>
-                <p>[Endereço e horário de atendimento]</p>
-                <p>[Advogadas responsáveis e números da OAB]</p>
+                <p>Rua Madri , 380 B, Jd. Espanha Cambé - CEP 86192-780</p>
+                <p>Horário de Atendimento das 9:00 às 18:00</p> 
+                <p>Dra. Adriana Marins Martins da Silva - 108.349 OAB/PR</p>
             </address>
         </div>
         <p class="container rodape__legal">© <span data-ano>2026</span> Martins Advogadas. Conteúdo de caráter informativo.</p>

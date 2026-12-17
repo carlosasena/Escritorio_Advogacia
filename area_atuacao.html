@@ -5,7 +5,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Áreas de Atuação | Martins Advogadas</title>
     <meta name="description" content="Direito internacional e imigratório, família, trabalho, previdenciário, civil e patrimonial.">
-    <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="favicon.ico" sizes="48x48">
+    <link rel="icon" href="img/favicon-32x32.png" type="image/png" sizes="32x32">
+    <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+    <link rel="manifest" href="site.webmanifest">
+    <meta name="theme-color" content="#0D1B2A">
     <link rel="stylesheet" href="style/style.css">
     <script src="js/script.js" defer></script>
 </head>
@@ -14,7 +18,10 @@
 
     <header class="topo">
         <div class="container topo__conteudo">
-            <a class="marca" href="index.html">Martins Advogadas</a>
+            <a class="logo" href="index.html" aria-label="Martins Advogadas, página inicial">
+                <img src="img/emblema-topo.png" alt="" width="160" height="160">
+                <img src="img/logotipo-nome.webp" alt="" class="logo__nome">
+            </a>
             <button class="menu-botao" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
             <nav id="menu" aria-label="Principal">
                 <ul>
@@ -27,6 +34,8 @@
             </nav>
         </div>
     </header>
+
+    <div class="marca-dagua" aria-hidden="true"></div>
 
     <main id="conteudo">
         <section class="abertura ">
@@ -47,9 +56,9 @@
             <div class="container bloco__grade">
                 <h2>Direito Internacional e Imigratório</h2>
                 <div class="bloco__corpo">
-                    <p>Assessoria jurídica em situações que envolvem múltiplas jurisdições, tratados internacionais e normas migratórias, incluindo regularização migratória, obtenção de vistos, reconhecimento de cidadania estrangeira, validação de documentos, casamento e divórcio internacional, alimentos no exterior, guarda internacional e reconhecimento de decisões estrangeiras.</p>
+                    <p>Assessoria jurídica em situações que envolvem múltiplas jurisdições, tratados internacionais e normas migratórias: vistos, regularização migratória, família, cidadania e validação de documentos.</p>
                     <p><a href="contato.html?area=internacional">Falar sobre Direito Internacional e Imigratório</a></p>
-                    <p><a href="direito_internacional.html">Ver serviços e etapas do atendimento internacional</a></p>
+                    <p><a href="direito_internacional.html">Ver todos os serviços, vistos e etapas do atendimento</a></p>
                 </div>
             </div>
         </section>
@@ -78,7 +87,15 @@
             <div class="container bloco__grade">
                 <h2>Direito Previdenciário</h2>
                 <div class="bloco__corpo">
-                    <p>Orientação e acompanhamento em requerimentos e demandas previdenciárias, incluindo aposentadorias, benefícios por incapacidade, pensões e revisões, com análise criteriosa do histórico contributivo perante os órgãos competentes e em juízo.</p>
+                    <p>Orientação e acompanhamento em requerimentos e demandas administrativas e judiciais, com análise criteriosa do histórico contributivo e dos requisitos legais aplicáveis a cada benefício:</p>
+                    <h3>Benefícios por Incapacidade (Saúde e Acidente)</h3>
+                    <p>Concessão e restabelecimento de auxílio por incapacidade temporária (antigo auxílio-doença), auxílio-acidente para sequelas que reduzam a capacidade laboral e atuação em perícias, prorrogações, indeferimentos e casos de limbo jurídico previdenciário.</p>
+                    <h3>Benefícios Assistenciais (BPC/LOAS)</h3>
+                    <p>Requerimento, revisão e defesa em casos de suspensão ou exigências do CadÚnico para pessoas com deficiência em situação de baixa renda (incluindo TEA/autismo e visão monocular) e idosos com 65 anos ou mais em vulnerabilidade social.</p>
+                    <h3>Benefícios para a Família e Maternidade</h3>
+                    <p>Concessão e regularização de salário-maternidade (incluindo autônomas, MEIs e desempregadas no período de graça), pensão por morte para dependentes e auxílio-reclusão para dependentes de segurados de baixa renda em regime fechado.</p>
+                    <h3>Aposentadorias e Revisões</h3>
+                    <p>Planejamento, requerimento e revisão de benefícios previdenciários junto aos órgãos competentes.</p>
                     <p><a href="contato.html?area=previdenciario">Falar sobre Direito Previdenciário</a></p>
                 </div>
             </div>
@@ -118,11 +135,12 @@
                 </ul>
             </nav>
             <!-- PREENCHER: dados reais do escritório -->
-            <address>
-                <p>[Telefone / WhatsApp]</p>
+           <address>
+                <p>Contatos: +55 43 8475-6271 / +55 43 8803-2991</p>
                 <p>[E-mail institucional]</p>
-                <p>[Endereço e horário de atendimento]</p>
-                <p>[Advogadas responsáveis e números da OAB]</p>
+                <p>Rua Madri , 380 B, Jd. Espanha Cambé - CEP 86192-780</p>
+                <p>Horário de Atendimento das 9:00 às 18:00</p> 
+                <p>Dra. Adriana Marins Martins da Silva - 108.349 OAB/PR</p>
             </address>
         </div>
         <p class="container rodape__legal">© <span data-ano>2026</span> Martins Advogadas. Conteúdo de caráter informativo.</p>

@@ -5,7 +5,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Direito Internacional e Imigratório | Martins Advogadas</title>
     <meta name="description" content="Vistos, regularização migratória, cidadania, família internacional e validação de documentos.">
-    <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="favicon.ico" sizes="48x48">
+    <link rel="icon" href="img/favicon-32x32.png" type="image/png" sizes="32x32">
+    <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+    <link rel="manifest" href="site.webmanifest">
+    <meta name="theme-color" content="#0D1B2A">
     <link rel="stylesheet" href="style/style.css">
     <script src="js/script.js" defer></script>
 </head>
@@ -14,7 +18,10 @@
 
     <header class="topo">
         <div class="container topo__conteudo">
-            <a class="marca" href="index.html">Martins Advogadas</a>
+            <a class="logo" href="index.html" aria-label="Martins Advogadas, página inicial">
+                <img src="img/emblema-topo.png" alt="" width="160" height="160">
+                <img src="img/logotipo-nome.webp" alt="" class="logo__nome">
+            </a>
             <button class="menu-botao" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
             <nav id="menu" aria-label="Principal">
                 <ul>
@@ -28,6 +35,8 @@
         </div>
     </header>
 
+    <div class="marca-dagua" aria-hidden="true"></div>
+
     <main id="conteudo">
         <section class="abertura ">
             <div class="container">
@@ -40,9 +49,15 @@
             <div class="container bloco__grade">
                 <h2>Como podemos ajudar</h2>
                 <div class="bloco__corpo">
-                    <p>Prestamos orientação estruturada para reduzir riscos, prevenir inconsistências documentais e conduzir cada etapa com segurança jurídica.</p>
+                    <p>Assessoria jurídica em situações que envolvem múltiplas jurisdições, tratados internacionais e normas migratórias. Prestamos orientação estruturada para reduzir riscos, prevenir inconsistências documentais e conduzir cada etapa com segurança jurídica.</p>
                     <h3>Vistos e regularização migratória</h3>
-                    <p>Orientação para diferentes modalidades de visto (como turismo/negócios, estudo, intercâmbio e trabalho), análise de elegibilidade, organização documental e acompanhamento das etapas procedimentais.</p>
+                    <p>Orientação, análise de elegibilidade, organização documental e acompanhamento em processos de concessão ou regularização, em diferentes modalidades e conforme o perfil do cliente. Entre os vistos para os Estados Unidos:</p>
+                    <ul class="vistos">
+                        <li><p class="vistos__codigo">B1/B2</p><h4>Turismo e negócios</h4><p>Orientação documental, preenchimento de formulários e preparação para entrevista.</p></li>
+                        <li><p class="vistos__codigo">F1</p><h4>Estudante</h4><p>Planejamento do processo, organização documental e orientação consular para cursos universitários ou de idiomas.</p></li>
+                        <li><p class="vistos__codigo">J1</p><h4>Intercâmbio</h4><p>Orientação processual, preparação documental e acompanhamento para programas culturais e acadêmicos.</p></li>
+                        <li><p class="vistos__codigo">H1B</p><h4>Trabalho</h4><p>Análise de elegibilidade, preparação documental e orientação consular para profissionais qualificados.</p></li>
+                    </ul>
                     <h3>Família e cidadania no contexto internacional</h3>
                     <p>Assessoria em casamento e divórcio internacional, reagrupamento familiar, alimentos no exterior, guarda internacional, reconhecimento de cidadania estrangeira, validação de documentos e homologação/reconhecimento de decisões estrangeiras.</p>
                 </div>
@@ -88,10 +103,11 @@
             </nav>
             <!-- PREENCHER: dados reais do escritório -->
             <address>
-                <p>[Telefone / WhatsApp]</p>
+                <p>Contatos: +55 43 8475-6271 / +55 43 8803-2991</p>
                 <p>[E-mail institucional]</p>
-                <p>[Endereço e horário de atendimento]</p>
-                <p>[Advogadas responsáveis e números da OAB]</p>
+                <p>Rua Madri , 380 B, Jd. Espanha Cambé - CEP 86192-780</p>
+                <p>Horário de Atendimento das 9:00 às 18:00</p> 
+                <p>Dra. Adriana Marins Martins da Silva - 108.349 OAB/PR</p>
             </address>
         </div>
         <p class="container rodape__legal">© <span data-ano>2026</span> Martins Advogadas. Conteúdo de caráter informativo.</p>

@@ -5,7 +5,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Martins Advogadas | Advocacia estratégica e próxima</title>
     <meta name="description" content="Escritório de advocacia com atuação em direito internacional, família, trabalho, previdenciário, civil e patrimonial.">
-    <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="favicon.ico" sizes="48x48">
+    <link rel="icon" href="img/favicon-32x32.png" type="image/png" sizes="32x32">
+    <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+    <link rel="manifest" href="site.webmanifest">
+    <meta name="theme-color" content="#0D1B2A">
     <link rel="stylesheet" href="style/style.css">
     <script src="js/script.js" defer></script>
 </head>
@@ -14,7 +18,10 @@
 
     <header class="topo">
         <div class="container topo__conteudo">
-            <a class="marca" href="index.html">Martins Advogadas</a>
+            <a class="logo" href="index.html" aria-label="Martins Advogadas, página inicial">
+                <img src="img/emblema-topo.png" alt="" width="160" height="160">
+                <img src="img/logotipo-nome.webp" alt="" class="logo__nome">
+            </a>
             <button class="menu-botao" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
             <nav id="menu" aria-label="Principal">
                 <ul>
@@ -28,15 +35,19 @@
         </div>
     </header>
 
+    <div class="marca-dagua" aria-hidden="true"></div>
+
     <main id="conteudo">
-        <section class="abertura abertura--home">
-            <div class="container">
-                <h1>Martins Advogadas</h1>
-                <p class="abertura__lema">Atuação jurídica estratégica, rigor técnico e proximidade em cada etapa do processo.</p>
-                <p class="abertura__texto">Oferecemos soluções jurídicas personalizadas, fundamentadas na legislação vigente, na doutrina e na jurisprudência, com atuação preventiva e contenciosa.</p>
-                <div class="acoes">
-                    <a class="botao" href="contato.html">Agendar atendimento</a>
-                    <a class="botao botao--contorno" href="area_atuacao.html">Conhecer áreas de atuação</a>
+        <section class="heroi">
+            <div class="container heroi__grade">
+                <div>
+                    <h1>Martins Advogadas</h1>
+                    <p class="heroi__lema">Atuação jurídica estratégica, rigor técnico e proximidade em cada etapa do processo.</p>
+                    <p>Oferecemos soluções jurídicas personalizadas, fundamentadas na legislação vigente, na doutrina e na jurisprudência, com atuação preventiva e contenciosa.</p>
+                    <div class="acoes">
+                        <a class="botao" href="contato.html">Agendar atendimento</a>
+                        <a class="botao botao--contorno" href="area_atuacao.html">Conhecer áreas de atuação</a>
+                    </div>
                 </div>
             </div>
         </section>
@@ -51,19 +62,18 @@
             </div>
         </section>
 
-        <section class="bloco bloco--claro">
-            <div class="container bloco__grade">
+        <section class="bloco bloco--escuro">
+            <div class="container">
                 <h2>Frentes de atuação</h2>
-                <div class="bloco__corpo">
-                    <p>Estruturamos nosso trabalho com análise criteriosa de cada caso e estratégias sob medida nas seguintes áreas:</p>
-                    <ul class="indice">
-                        <li><a href="area_atuacao.html#internacional"><h3>Direito Internacional e Imigratório</h3><p>Demandas transnacionais, vistos, regularização migratória, cidadania e validação de documentos.</p></a></li>
-                        <li><a href="area_atuacao.html#familia"><h3>Direito de Família</h3><p>Divórcio, guarda, pensão alimentícia, regulamentação de convivência e soluções consensuais ou contenciosas.</p></a></li>
-                        <li><a href="area_atuacao.html#trabalho"><h3>Direito do Trabalho</h3><p>Defesa de direitos em relações empregatícias, verbas rescisórias, horas extras e reconhecimento de vínculo.</p></a></li>
-                        <li><a href="area_atuacao.html#previdenciario"><h3>Direito Previdenciário</h3><p>Análise contributiva, aposentadorias, benefícios por incapacidade, pensões e revisões.</p></a></li>
-                        <li><a href="area_atuacao.html#civil"><h3>Direito Civil e Patrimonial</h3><p>Responsabilidade civil, indenizações, contratos, cobranças e proteção patrimonial.</p></a></li>
-                    </ul>
-                </div>
+                <p class="bloco__intro">Estruturamos nosso trabalho com análise criteriosa de cada caso e estratégias sob medida nas seguintes áreas:</p>
+                <ul class="cartoes">
+                    <li><a href="area_atuacao.html#internacional"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><h3>Direito Internacional e Imigratório</h3><p>Demandas transnacionais, vistos (como B1/B2, F1, J1 e H1B), regularização migratória, cidadania e validação de documentos.</p></a></li>
+                    <li><a href="area_atuacao.html#familia"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="7" r="3"/><circle cx="17" cy="9" r="2.3"/><path d="M2.5 20c0-7 11-7 11 0M14.5 20c0-5.5 7-5.5 7 0"/></svg><h3>Direito de Família</h3><p>Divórcio, guarda, pensão alimentícia, regulamentação de convivência e soluções consensuais ou contenciosas.</p></a></li>
+                    <li><a href="area_atuacao.html#trabalho"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7.5" width="18" height="12" rx="1"/><path d="M9 7.5V4.5h6v3M3 13h18"/></svg><h3>Direito do Trabalho</h3><p>Defesa de direitos em relações empregatícias, verbas rescisórias, horas extras e reconhecimento de vínculo.</p></a></li>
+                    <li><a href="area_atuacao.html#previdenciario"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v5c0 5-3.500 8.500-8 10-4.500-1.500-8-5-8-10V6z"/><path d="M8.500 12l2.500 2.500 4.500-5"/></svg><h3>Direito Previdenciário</h3><p>Aposentadorias, benefícios por incapacidade, BPC/LOAS, salário-maternidade, pensões e revisões.</p></a></li>
+                    <li><a href="area_atuacao.html#civil"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7M5.500 9.500V20h13V9.500M10 20v-6h4v6"/></svg><h3>Direito Civil e Patrimonial</h3><p>Responsabilidade civil, indenizações, contratos, cobranças e proteção patrimonial.</p></a></li>
+                    <li class="cartoes__convite"><a href="contato.html"><h3>Fale com o escritório</h3><p>Conte o seu caso e avaliaremos a sua demanda.</p></a></li>
+                </ul>
             </div>
         </section>
 
@@ -92,10 +102,11 @@
             </nav>
             <!-- PREENCHER: dados reais do escritório -->
             <address>
-                <p>[Telefone / WhatsApp]</p>
+                <p>Contatos: +55 43 8475-6271 / +55 43 8803-2991</p>
                 <p>[E-mail institucional]</p>
-                <p>[Endereço e horário de atendimento]</p>
-                <p>[Advogadas responsáveis e números da OAB]</p>
+                <p>Rua Madri , 380 B, Jd. Espanha Cambé - CEP 86192-780</p>
+                <p>Horário de Atendimento das 9:00 às 18:00</p> 
+                <p>Dra. Adriana Marins Martins da Silva - 108.349 OAB/PR</p>
             </address>
         </div>
         <p class="container rodape__legal">© <span data-ano>2026</span> Martins Advogadas. Conteúdo de caráter informativo.</p>

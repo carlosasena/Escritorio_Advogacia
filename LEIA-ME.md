@@ -7,7 +7,8 @@ Abra `index.html` no navegador.
     style/style.css
     js/script.js
     fonts/Cormorant_Garamond/   fonts/montserrat/
-    img/favicon.svg
+    img/ (logotipo, ícones, marca d'água)
+    favicon.ico, site.webmanifest
 
 ## Preencher antes de publicar
 
